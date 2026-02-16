@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Dit navn] – Billedkunstner</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #111;
+    }
+    header {
+      text-align: center;
+      padding: 100px 20px 50px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    section {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      border-top: 1px solid #ccc;
+    }
+    a {
+      color: #111;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>[Dit navn]</h1>
+  <p>Billedkunstner med fokus på hverdagen<br>Maleri og fotografi · Ry</p>
+</header>
+
+<section>
+  <h2>2026 – Maleri</h2>
+  <ul>
+    <li>Uden titel (I) — olie på lærred</li>
+    <li>Studie i grå — akryl på lærred</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2024 – Fotografi</h2>
+  <ul>
+    <li>Tåge over vandet — analog / Fine art print</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2022 – Fotografi</h2>
+  <ul>
+    <li>Barcelona — analog s/h, serie</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2020 – Fotografi</h2>
+  <ul>
+    <li>Ungdom — analog, hjemmelavede rammer</li>
+  </ul>
+</section>
+
+<footer>
+  <p>✉️ <a href="mailto:mail@dinmail.dk">mail@dinmail.dk</a> · 📷 <a href="https://instagram.com/dinprofil" target="_blank">@dinprofil</a></p>
+</footer>
+
+</body>
+</html>
